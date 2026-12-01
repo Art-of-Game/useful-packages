@@ -264,13 +264,13 @@
     "name": "com.netpyoung.webp",
     "description": "webp made easy for Unity3d.",
     "dist-tags": {
-      "latest": "0.3.22"
+      "latest": "0.3.23"
     },
     "versions": {
-      "0.3.22": "latest"
+      "0.3.23": "latest"
     },
     "time": {
-      "modified": "2026-10-31T21:55:37.697Z"
+      "modified": "2026-12-01T20:59:16.984Z"
     }
   },
   "com.nosuchstudio.rtltmpro": {
