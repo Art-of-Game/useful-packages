@@ -531,7 +531,7 @@
     {
       "package": {
         "name": "com.netpyoung.webp",
-        "version": "0.3.23",
+        "version": "0.3.24",
         "displayName": "Unity.WebP",
         "description": "webp made easy for Unity3d.",
         "keywords": [
@@ -542,7 +542,7 @@
           "name": "netpyoung",
           "url": "https://github.com/netpyoung/unity.webp"
         },
-        "date": "2026-12-01T20:59:16.984Z"
+        "date": "2026-12-03T02:10:57.567Z"
       },
       "score": {
         "final": 1,

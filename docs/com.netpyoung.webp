@@ -1,7 +1,7 @@
 {
   "name": "com.netpyoung.webp",
   "dist-tags": {
-    "latest": "0.3.23"
+    "latest": "0.3.24"
   },
   "versions": {
     "0.3.22": {
@@ -71,12 +71,47 @@
         "integrity": "sha512-7gIllfuk+ChrqQzzphvfsLDgbyHDv5Pe5NJ1y1ohGYkf8PLGREfz/eZ15cPyzi1EBc5OQ1blEi8pP0rrEgLlqQ=="
       },
       "_gitTagOf": "aa9f24ff8dfbd52e6e7e740df9bc2ecbfade3f0f"
+    },
+    "0.3.24": {
+      "name": "com.netpyoung.webp",
+      "displayName": "Unity.WebP",
+      "version": "0.3.24",
+      "unity": "2018.4",
+      "description": "webp made easy for Unity3d.",
+      "keywords": [
+        "webp",
+        "unity.webp"
+      ],
+      "license": "MIT",
+      "category": "image",
+      "samples": [
+        {
+          "displayName": "backward-compatibility-2022-ios",
+          "description": "backward compatibility 2022 ios.",
+          "path": "Samples~/backward-compatibility-2022-ios"
+        }
+      ],
+      "author": {
+        "name": "netpyoung",
+        "url": "https://github.com/netpyoung/unity.webp"
+      },
+      "documentationUrl": "https://github.com/netpyoung/unity.webp#readme",
+      "changelogUrl": "https://github.com/netpyoung/unity.webp/releases/tag/0.3.24",
+      "licensesUrl": "https://github.com/netpyoung/unity.webp/blob/0.3.24/unity_project/Assets/unity.webp/LICENSE.md",
+      "_id": "com.netpyoung.webp@0.3.24",
+      "dist": {
+        "tarball": "https://github.com/Art-of-Game/useful-packages/releases/download/com.netpyoung.webp-0.3.24/com.netpyoung.webp-0.3.24.tgz",
+        "shasum": "d0e8e6c0eaf2e6c15b182e58d6acea0c791612db",
+        "integrity": "sha512-jNs/tUfy0EzTKhdRb2vOJUhFpYv+xDlOYV75OrHAC+QAedaamr8n6PPbZpFAq2XRpJsy5PiO+4GGYbR2rd6d6g=="
+      },
+      "_gitTagOf": "d0e8e6c0eaf2e6c15b182e58d6acea0c791612db"
     }
   },
   "time": {
     "0.3.22": "2026-10-31T21:55:37.697Z",
-    "modified": "2026-12-01T20:59:16.984Z",
-    "0.3.23": "2026-12-01T20:59:16.984Z"
+    "modified": "2026-12-03T02:10:57.567Z",
+    "0.3.23": "2026-12-01T20:59:16.984Z",
+    "0.3.24": "2026-12-03T02:10:57.567Z"
   },
   "description": "webp made easy for Unity3d."
 }
