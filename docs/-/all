@@ -199,13 +199,13 @@
     "name": "com.coffee.ui-effect",
     "description": "UIEffect is an open-source package that allows you to intuitively apply rich UI effects directly from the Inspector or via code.\nCombine various filters, such as grayscale, blur, and dissolve, to decorate your UI with a unique visual style!",
     "dist-tags": {
-      "latest": "5.15.1"
+      "latest": "5.15.2"
     },
     "versions": {
-      "5.15.1": "latest"
+      "5.15.2": "latest"
     },
     "time": {
-      "modified": "2026-11-27T12:13:23.072Z"
+      "modified": "2026-12-08T14:21:31.246Z"
     }
   },
   "com.cysharp.magiconion.client.unity": {
