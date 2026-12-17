@@ -1,7 +1,7 @@
 {
   "name": "com.google.firebase.messaging",
   "dist-tags": {
-    "latest": "14.2.0"
+    "latest": "14.3.0"
   },
   "versions": {
     "14.0.0": {
@@ -96,13 +96,46 @@
         "integrity": "sha512-ozoz0Tif4VowDyDgs6oinQ6XsOVLcrWfNhLEiIssqoC6sKTuZCHnUAZeP0ERATdO013KmcO0+lTbaA88PenVXQ=="
       },
       "_gitTagOf": "254b6a6267669f55c2872623b099fbc80aa0dc70"
+    },
+    "14.3.0": {
+      "name": "com.google.firebase.messaging",
+      "version": "14.3.0",
+      "displayName": "Firebase Cloud Messaging",
+      "keywords": [
+        "Google",
+        "Firebase",
+        "Cloud Messaging",
+        "Messaging",
+        "vh-name:FirebaseMessaging",
+        "vh-name:Firebase Cloud Messaging"
+      ],
+      "author": {
+        "name": "Google LLC",
+        "url": "https://firebase.google.com/docs/cloud-messaging/unity/client"
+      },
+      "description": "Send targeted messages and notifications.\n\nCloud Messaging gives you a reliable and battery-efficient way to send messages and notifications across platforms. You can target your messages to certain segments of players and customize them to suit your game's brand. You can also gauge their effectiveness with statistics like click rate, open rate, and the downstream effect on conversions.",
+      "unity": "2022.1",
+      "dependencies": {
+        "com.google.firebase.app": "14.3.0"
+      },
+      "documentationUrl": "https://firebase.google.com/docs/cloud-messaging/unity/get-started",
+      "changelogUrl": "https://firebase.google.com/support/release-notes/unity",
+      "licensesUrl": "https://github.com/firebase/firebase-unity-sdk/blob/v14.3.0/LICENSE",
+      "_id": "com.google.firebase.messaging@14.3.0",
+      "dist": {
+        "tarball": "https://github.com/Art-of-Game/useful-packages/releases/download/com.google.firebase.messaging-14.3.0/com.google.firebase.messaging-14.3.0.tgz",
+        "shasum": "63f0db2bfce329d4556967ae36f0dd1697b20e2c",
+        "integrity": "sha512-cF73LWL8YLkQ9yKoUXpfJhlk9JvgD20kFYRzywMvLDLe63l95e81TQkiOl2h3pSvC9IajYxER1Z4iZwo7uIGLg=="
+      },
+      "_gitTagOf": "63f0db2bfce329d4556967ae36f0dd1697b20e2c"
     }
   },
   "time": {
     "14.0.0": "2026-10-31T13:42:20.362Z",
-    "modified": "2026-11-20T11:34:49.531Z",
+    "modified": "2026-12-17T09:45:11.479Z",
     "14.1.0": "2026-10-31T21:20:39.523Z",
-    "14.2.0": "2026-11-20T11:34:49.531Z"
+    "14.2.0": "2026-11-20T11:34:49.531Z",
+    "14.3.0": "2026-12-17T09:45:11.479Z"
   },
   "description": "Send targeted messages and notifications.\n\nCloud Messaging gives you a reliable and battery-efficient way to send messages and notifications across platforms. You can target your messages to certain segments of players and customize them to suit your game's brand. You can also gauge their effectiveness with statistics like click rate, open rate, and the downstream effect on conversions."
 }

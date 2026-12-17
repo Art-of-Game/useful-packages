@@ -1,7 +1,7 @@
 {
   "name": "com.google.firebase.firestore",
   "dist-tags": {
-    "latest": "14.2.0"
+    "latest": "14.3.0"
   },
   "versions": {
     "14.1.0": {
@@ -67,12 +67,45 @@
         "integrity": "sha512-9pWXetG5l3vJg7Yi8/aG279KoyS5LKDNNuLOKOE2LOV8ZksezaYk1csDNTLWM6eJgbWg5ahziZDGGRYnEqN6XQ=="
       },
       "_gitTagOf": "01aa1aa31dcc41d155020524373d2b7037bb2672"
+    },
+    "14.3.0": {
+      "name": "com.google.firebase.firestore",
+      "version": "14.3.0",
+      "displayName": "Cloud Firestore",
+      "keywords": [
+        "Google",
+        "Firebase",
+        "Firestore",
+        "Cloud",
+        "vh-name:FirebaseFirestore",
+        "vh-name:Cloud Firestore"
+      ],
+      "author": {
+        "name": "Google LLC",
+        "url": "https://firebase.google.com/docs/firestore"
+      },
+      "description": "Store and sync game data at global scale.\n\nCloud Firestore is a flexible NoSQL document database that lets you easily store, sync, and query data for your games - at global scale.\n\nFirestore supports a million players connected simultaneously with a guaranteed uptime of 5 nines for multi-region instances. That's less than 5 minutes of downtime a year!\n\nWith Cloud Firestore, your players can access and make changes to their data at any time, even when they're offline.",
+      "unity": "2022.1",
+      "dependencies": {
+        "com.google.firebase.app": "14.3.0"
+      },
+      "documentationUrl": "https://firebase.google.com/docs/firestore/quickstart",
+      "changelogUrl": "https://firebase.google.com/support/release-notes/unity",
+      "licensesUrl": "https://github.com/firebase/firebase-unity-sdk/blob/v14.3.0/LICENSE",
+      "_id": "com.google.firebase.firestore@14.3.0",
+      "dist": {
+        "tarball": "https://github.com/Art-of-Game/useful-packages/releases/download/com.google.firebase.firestore-14.3.0/com.google.firebase.firestore-14.3.0.tgz",
+        "shasum": "7442ca0d6cad1b3ef4adb6649b53012104692f7d",
+        "integrity": "sha512-/EWPPj4+9DlEL0dowWoaiz82XmdKl929QdQIgmA2AV8z1U6XUVqTSX7+KLt1DM+MMgOK/P99gnaMYlTfyW8Bdw=="
+      },
+      "_gitTagOf": "7442ca0d6cad1b3ef4adb6649b53012104692f7d"
     }
   },
   "time": {
-    "modified": "2026-11-20T11:35:15.815Z",
+    "modified": "2026-12-17T09:45:37.303Z",
     "14.1.0": "2026-10-31T21:21:04.397Z",
-    "14.2.0": "2026-11-20T11:35:15.815Z"
+    "14.2.0": "2026-11-20T11:35:15.815Z",
+    "14.3.0": "2026-12-17T09:45:37.303Z"
   },
   "description": "Store and sync game data at global scale.\n\nCloud Firestore is a flexible NoSQL document database that lets you easily store, sync, and query data for your games - at global scale.\n\nFirestore supports a million players connected simultaneously with a guaranteed uptime of 5 nines for multi-region instances. That's less than 5 minutes of downtime a year!\n\nWith Cloud Firestore, your players can access and make changes to their data at any time, even when they're offline."
 }
