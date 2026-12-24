@@ -1,7 +1,7 @@
 {
   "name": "com.adrenak.rnnoise4unity",
   "dist-tags": {
-    "latest": "1.0.0"
+    "latest": "1.0.1"
   },
   "versions": {
     "1.0.0": {
@@ -35,11 +35,44 @@
         "integrity": "sha512-vaEzeykxSTAxI99ioziCapB0Db7FCAt0V+TOxcPA+ReBKC7MjbBSO2BVqNk91ivDSkB82C7ALsGCLnN86Ppifw=="
       },
       "_gitTagOf": "1a2e9bb3a22a3ad1aa01cc97d314395c5ae9489f"
+    },
+    "1.0.1": {
+      "name": "com.adrenak.rnnoise4unity",
+      "version": "1.0.1",
+      "displayName": "Adrenak.RNNoise4Unity",
+      "description": "RNNoise for Unity",
+      "unity": "2021.3",
+      "author": {
+        "name": "Vatsal Ambastha",
+        "email": "ambastha.vatsal@gmail.com",
+        "url": "http://www.vatsalambastha.com"
+      },
+      "license": "BSD 3-Clause License",
+      "keywords": [
+        "Audio",
+        "Noise",
+        "Denoising",
+        "RNNoise",
+        "voip",
+        "voice",
+        "speech"
+      ],
+      "documentationUrl": "https://github.com/adrenak/RNNoise4Unity#readme",
+      "changelogUrl": "https://github.com/adrenak/RNNoise4Unity/commits/upm",
+      "licensesUrl": "https://github.com/adrenak/RNNoise4Unity/blob/master/LICENSE",
+      "_id": "com.adrenak.rnnoise4unity@1.0.1",
+      "dist": {
+        "tarball": "https://github.com/Art-of-Game/useful-packages/releases/download/com.adrenak.rnnoise4unity-1.0.1/com.adrenak.rnnoise4unity-1.0.1.tgz",
+        "shasum": "caf591f482bc4940973acf6160aae0f3a31159f6",
+        "integrity": "sha512-WFKlaVPqKVLhb1JpM4OpPW0Tx1b03pfPQa0pCLMeZy5hU7ZCuLKCvj0oMh/4THHUEyslrDf8kdtlcz3xpznwuA=="
+      },
+      "_gitTagOf": "caf591f482bc4940973acf6160aae0f3a31159f6"
     }
   },
   "time": {
     "1.0.0": "2026-10-31T22:24:51.233Z",
-    "modified": "2026-10-31T22:24:51.233Z"
+    "modified": "2026-12-24T10:17:08.274Z",
+    "1.0.1": "2026-12-24T10:17:08.274Z"
   },
   "description": "RNNoise for Unity"
 }

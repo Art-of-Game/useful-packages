@@ -342,13 +342,13 @@
     "name": "com.adrenak.rnnoise4unity",
     "description": "RNNoise for Unity",
     "dist-tags": {
-      "latest": "1.0.0"
+      "latest": "1.0.1"
     },
     "versions": {
-      "1.0.0": "latest"
+      "1.0.1": "latest"
     },
     "time": {
-      "modified": "2026-10-31T22:24:51.233Z"
+      "modified": "2026-12-24T10:17:08.274Z"
     }
   },
   "com.adrenak.unimic": {

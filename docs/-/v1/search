@@ -683,7 +683,7 @@
     {
       "package": {
         "name": "com.adrenak.rnnoise4unity",
-        "version": "1.0.0",
+        "version": "1.0.1",
         "displayName": "Adrenak.RNNoise4Unity",
         "description": "RNNoise for Unity",
         "keywords": [
@@ -700,7 +700,7 @@
           "email": "ambastha.vatsal@gmail.com",
           "url": "http://www.vatsalambastha.com"
         },
-        "date": "2026-10-31T22:24:51.233Z"
+        "date": "2026-12-24T10:17:08.274Z"
       },
       "score": {
         "final": 1,
